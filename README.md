@@ -1,7 +1,3 @@
-# Entrelinhas
-
-Trabalho de Banco de Dados I — UFRJ. Catálogo literário com React, Flask e MySQL.
-
 ## Rodar localmente
 
 Requisitos: Python 3.10+, Node.js 20.19+ ou 22.12+ e MySQL 8.0.16+.
